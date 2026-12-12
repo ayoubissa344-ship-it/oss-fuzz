@@ -405,3 +405,5 @@ class ProjectTest(fake_filesystem_unittest.TestCase):
         project_yaml_path,
         contents='language: c++\nbase_os_version: ubuntu-20-04\n')
     self.assertEqual(self.internal_project.base_os_version, 'ubuntu-20-04')
+
+# Trigger CI validation for infra tests.
