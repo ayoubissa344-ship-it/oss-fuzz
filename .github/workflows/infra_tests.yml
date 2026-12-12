@@ -9,6 +9,13 @@ on:
       - 'infra/**'
       - '.github/workflows/**'
 
+  push:
+    branches:
+      - 'ci/run-infra-tests'
+    paths:
+      - 'infra/**'
+      - '.github/workflows/**'
+
 jobs:
   build:
     runs-on: ubuntu-latest
